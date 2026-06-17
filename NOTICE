@@ -1,0 +1,34 @@
+agent-image-webui
+Copyright (c) 2026 ArchAIHarness
+
+This repository is licensed under the MIT License (see LICENSE).
+
+This repository's own source — Dockerfile, docker scripts, default
+configuration files, and documentation — is provided under the MIT
+License. Third-party software bundled into the resulting container
+image is governed by its own license.
+
+------------------------------------------------------------------
+
+Bundled at image build time: AionUi
+  Copyright (c) iOfficeAI
+  https://github.com/iOfficeAI/AionUi
+  Licensed under the Apache License, Version 2.0
+
+The AionUi sources are not redistributed in this repository. The
+official upstream sources are fetched from iOfficeAI/AionUi (main
+branch) at image build time, built into server and renderer
+artifacts following the upstream Dockerfile build steps, and copied
+into the runtime image. Distribution of the resulting image must
+preserve AionUi's Apache-2.0 attribution and NOTICE.
+
+------------------------------------------------------------------
+
+Bundled at image build time: OpenCode
+  Copyright (c) sst
+  https://github.com/sst/opencode
+  Licensed under the MIT License
+
+The OpenCode CLI is installed at image build time via npm
+(`npm install -g opencode-ai`) and is not redistributed in source
+form in this repository.
